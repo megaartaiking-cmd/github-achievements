@@ -20,3 +20,8 @@ This repository documents progress as each workflow is completed.
 
 
 
+
+## Notes
+
+Achievements can take a few minutes to appear on a profile after the qualifying action. Pair Extraordinaire, Galaxy Brain, and sponsor-related achievements are intentionally out of scope for this repository.
+
