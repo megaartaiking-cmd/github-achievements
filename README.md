@@ -11,3 +11,12 @@ Tracking GitHub profile achievements and learning GitHub workflows.
 ## Progress
 
 This repository documents progress as each workflow is completed.
+
+## Checklist
+
+- [x] Create this repository with a README.
+- [x] Open and close an issue quickly.
+- [ ] Merge additional pull requests and confirm badges on the profile.
+
+
+
