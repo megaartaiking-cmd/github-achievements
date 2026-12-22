@@ -34,3 +34,8 @@ Achievements can take a few minutes to appear on a profile after the qualifying 
 Pull requests in this repository are used to practice review requests, co-authored commits, and merging workflows.
 
 
+
+## Co-authored commits
+
+Some commits in this repository are co-authored with @ahmadking09king to document collaborative work and practice GitHub's co-author trailer format.
+
